@@ -24,7 +24,7 @@ jobs:
         run: |
           mkdir -p _site
           cp -R website/. _site/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
